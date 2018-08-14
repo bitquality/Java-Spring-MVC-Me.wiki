@@ -1,8 +1,9 @@
 Welcome to the Java wiki!
 
-Basics:
+Basics 4 Hours:
 
 https://docs.oracle.com/javase/tutorial/java/index.html
 
-TestNG:
+TestNG in 1 hour:
 
+http://testng.org/doc/documentation-main.html
