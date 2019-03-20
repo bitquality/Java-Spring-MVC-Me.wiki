@@ -2,9 +2,11 @@
 
 **Spring boot** is a utility for setting up applications quickly, offering an out of the box configuration in order to build Spring powered applications. As you may know, Spring integrates a wide range of different modules in its umbrella, as spring-core, spring-data, spring-web (which includes Spring MVC, by the way) and so on. With this tool you can tell Spring how many of them to use and you'll get a fast setup for them (you are allowed to change it by yourself later on).
 
-
-**Spring Boot vs Spring MVC:**
-
 If you want to do web application development using Spring, you would use Spring MVC anyway.
+
+**Spring Initializer:**
+
+start.sprint.io
+
 
 
