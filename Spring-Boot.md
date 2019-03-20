@@ -6,7 +6,11 @@ If you want to do web application development using Spring, you would use Spring
 
 **Spring Initializer:**
 
-start.sprint.io
+Three ways
+
+1. From Website start.sprint.io
+2. Using curl command
+3. Spring initializer plugin for intellij
 
 
 
