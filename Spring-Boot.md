@@ -12,5 +12,5 @@ Three ways
 2. Using curl command
 3. Spring initializer plugin for intellij
 
-
-
+SPRING_PROFILES_ACTIVE=test mvn spring-boot:run
+server.port = 7070 in application.properties file
