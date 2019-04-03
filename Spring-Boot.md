@@ -14,3 +14,8 @@ Three ways
 
 SPRING_PROFILES_ACTIVE=test mvn spring-boot:run
 server.port = 7070 in application.properties file
+
+
+**SessionStorage**: 
+
+Data stored using sessionStorage do not persist across browser tabs, even if two tabs both contain webpages from the same domain origin. In other words, data inside sessionStorage is confined to not just the domain and directory of the invoking page, but the browser tab in which the page is contained in. Contrast that to session cookies, which do persist data from tab to tab.
