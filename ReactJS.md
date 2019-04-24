@@ -76,7 +76,6 @@ It gives app global state
 
 Do not overuse redux.
 
-hello@finnovative.io
 
 Ionic framework does build native apps for iOS and android but it runs them in web container. Whereas react native can compile as native apps..
 
@@ -121,11 +120,6 @@ Material-ui js lib for reacts
 
 Questions:
 
-Website hosting
-
-Middleware
-
-
-Your company website is react too ?
+Corporate training: 3K 2 Days, 12 member class.
 
 
