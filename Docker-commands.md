@@ -2,6 +2,8 @@
 
 `docker ps`
 
+Above command will list out the instances
+
 Look for “the job or service” and get the container ID (edited) 
 
 `docker exec -it 1abc234j2342 bash`
